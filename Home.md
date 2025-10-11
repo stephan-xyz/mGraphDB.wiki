@@ -9,4 +9,4 @@ There several basic concept about the project and the product.
    * Rust :  for performance, memory safety, ...
    * Swift : for direct integration in iOS / MacOS software
 * The target is at the moment to provide a stable embedded database provide different abstraction layers but for the moment does not target for the moment full ACID support. 
-* The following page discuss different [design variations] for the persistent layer for a small profile. 
+* The following page discuss different [design variations](Design-Variations) for the persistent layer for a small profile. 
