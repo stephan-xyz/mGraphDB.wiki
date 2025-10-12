@@ -11,3 +11,5 @@ The following image use the vocabulary [RDF](https://www.w3.org/TR/rdf12-schema/
 
 * In this database the elements Edge and Property are all "subclasses" of a Node. (here starts the differences to RDF).
 
+<img width="665" height="448" alt="Screenshot 2025-10-12 at 17 20 34" src="https://github.com/user-attachments/assets/9eff4527-5947-48cd-a420-5869333a728f" />
+
