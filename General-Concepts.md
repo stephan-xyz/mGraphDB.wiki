@@ -1,6 +1,6 @@
 The database and all its component cover the following general concepts structured according to general database requirements 
 
-The datas is aligned to the [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory)
+The database is aligned to the [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and heavily inspired by [Neo4J](https://neo4j.com/).
 
 ## Graph Concept
 * Typical elements of a graph are Node, Edge and Property.
