@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Design Variations](Design-Variations)
-- [Setup Instructions](Setup-Instructions)
+- [General-Concepts](General-Concepts)
 - [Architecture](Architecture)
+- [Design Variations](Design-Variations)
 - [FAQ](FAQ)
