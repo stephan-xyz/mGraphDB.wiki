@@ -3,7 +3,8 @@ The database and all its component cover the following general concepts structur
 The database is aligned to the [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and essentially inspired by [Neo4J](https://neo4j.com/).
 
 ## Graph Concept
-* Typical elements of a graph are Node, Edge and Property. 
+* Typical elements of a graph are Node, Edge and Property.
+
 The following examples use the vocabulary [RDF](https://www.w3.org/TR/rdf12-schema/) just as an example. This does not mean the tool is design the to cover all [RDF Concepts](https://www.w3.org/TR/rdf12-concepts/). 
 
 <img width="644" height="629" alt="Screenshot 2025-10-12 at 17 00 29" src="https://github.com/user-attachments/assets/a49d1955-32a3-4abd-afe2-0cb44c6c2807" />
