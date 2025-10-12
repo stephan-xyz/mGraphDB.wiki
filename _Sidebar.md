@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Introduction](Introduction)
+- [Design Variations](Design-Variations)
 - [Setup Instructions](Setup-Instructions)
 - [Architecture](Architecture)
 - [FAQ](FAQ)
