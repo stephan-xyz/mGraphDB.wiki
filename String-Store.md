@@ -41,3 +41,9 @@ Each entry inside a block:
        pub fn hash_of(&self, id: StrId) -> Option<StrHash>;
    }
 ```
+
+## Optional Bloom Filter
+* Per-segment bit array of all stored hash128 values
+* Rejects “definitely not present” lookups without I/O
+* Built in RAM and appended at segment close
+* Can be disabled or added later (footer flag bloom_flags=0x01)
