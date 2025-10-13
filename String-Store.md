@@ -19,7 +19,9 @@ It provides compact 64-bit references for internal use and 128-bit content hashe
 ```
 
 Each entry inside a block:
+```
 [hash128][varint len][UTF-8 bytes][crc32]
+```
 
 * hash128 – BLAKE3-128 or xxh3-128 for dedup & integrity
 * varint len – LEB128 length of the string
