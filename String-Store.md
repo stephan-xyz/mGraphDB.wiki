@@ -28,6 +28,7 @@ Each entry inside a block:
 
 ##  Rust API Sketch
 
+```
    type StrId = u64;
    #[derive(Clone, Copy, Eq, PartialEq, Hash)]
    pub struct StrHash(pub [u8; 16]);
@@ -39,3 +40,4 @@ Each entry inside a block:
        pub fn id_of(&self, h: StrHash) -> Option<StrId>;
        pub fn hash_of(&self, id: StrId) -> Option<StrHash>;
    }
+```
