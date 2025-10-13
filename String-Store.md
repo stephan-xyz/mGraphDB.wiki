@@ -10,11 +10,11 @@ Targets
 * Simple KISS layout and API
 
 
-SegmentFile
- ├─ Block[0..N]            // compressed data blocks (~64 KiB each)
- ├─ BlockDirectory         // offsets/sizes for all blocks
- ├─ [optional] BloomBits   // bit array (~1 MiB per 1 M strings @ 1% FPR)
- └─ SegmentFooter          // offsets, counts, CRCs, magic
+   SegmentFile
+   ├─ Block[0..N]            // compressed data blocks (~64 KiB each)
+   ├─ BlockDirectory         // offsets/sizes for all blocks
+   ├─ [optional] BloomBits   // bit array (~1 MiB per 1 M strings @ 1% FPR)
+   └─ SegmentFooter          // offsets, counts, CRCs, magic
 
 Each entry inside a block:
 [hash128][varint len][UTF-8 bytes][crc32]
@@ -26,14 +26,14 @@ Each entry inside a block:
 
 ##  Rust API Sketch
 
-`type StrId = u64;
-#[derive(Clone, Copy, Eq, PartialEq, Hash)]
-pub struct StrHash(pub [u8; 16]);
-
-impl StringStore {
-    pub fn intern(&mut self, s: &str) -> (StrHash, StrId);
-    pub fn resolve_id(&self, id: StrId) -> Option<&str>;
-    pub fn resolve_hash(&self, h: StrHash) -> Option<&str>;
-    pub fn id_of(&self, h: StrHash) -> Option<StrId>;
-    pub fn hash_of(&self, id: StrId) -> Option<StrHash>;
-}`
+   type StrId = u64;
+   #[derive(Clone, Copy, Eq, PartialEq, Hash)]
+   pub struct StrHash(pub [u8; 16]);
+   
+   impl StringStore {
+       pub fn intern(&mut self, s: &str) -> (StrHash, StrId);
+       pub fn resolve_id(&self, id: StrId) -> Option<&str>;
+       pub fn resolve_hash(&self, h: StrHash) -> Option<&str>;
+       pub fn id_of(&self, h: StrHash) -> Option<StrId>;
+       pub fn hash_of(&self, id: StrId) -> Option<StrHash>;
+   }
