@@ -73,3 +73,4 @@ Value (data 16byte) : Small Graph DB
 * VERSION : somehow a version counter to store the history of changes / but maybe handed on a higher abstraction layer
 * ENUM    : TBD
 
+Long strings need the be started in a [String Store](String-Store).
