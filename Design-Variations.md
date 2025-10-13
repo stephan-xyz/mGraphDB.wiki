@@ -8,7 +8,7 @@ In this configuration the tool focus on the a very small memory footprint, other
 
 The current design options are the following 
 
-<img width="975" height="473" alt="Screenshot 2025-10-13 at 08 22 07" src="https://github.com/user-attachments/assets/dd1e77ec-299d-449e-bfd8-19b42d077b83" />
+<img width="975" height="473" alt="Screenshot 2025-10-13 at 08 22 07" src="https://github.com/user-attachments/assets/6d93caae-0419-421d-89a1-5d26df16cbb6" />
 
 
 ### Common of all versions are the following definitions
