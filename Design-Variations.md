@@ -28,7 +28,19 @@ The current design options are the following
   * out: a (optional) reference to the first edge
   * key: a reference to the property / edge ID (in case of those types)
 
+flags COULD look like this
+
+* bit7 = DEAD (tombstone)  ← high bit makes scans fast
+* bit6 = HAS_IN
+* bit5 = HAS_OUT
+* bit4 = HAS_PROP
+* bits0..3 = TYPE (0–15)
+
+
 **Edge**
+
+Edge and properties are stored in the property.store.
+
 As edge and properties are always combined it shares the record size. The size is always 16 bytes fix. This is a tradeoff of several parameters primary driven by the different property types (especially string).
 
 In the edge case of a edge type (the information is already known from the node) the key values are
@@ -37,19 +49,23 @@ In the edge case of a edge type (the information is already known from the node)
 
 **Property** 
 
+The property store is based on the buffer of 16 bytes. The main driver for the size of the property buffer is a (basic) statistical analysis of the common length of words in different languages. This allows a broad range of types to support.
+
+The type is stored within the flags (see e.g. nodes)
+
+The following types which could be supported, it is not clear the final scope.
+
 Value (data 16byte) : Small Graph DB
-* Text : in UTF8 this (16 byte) is sufficient for English (24 bytes for unknown language)
-* Timestamp / Date  : here as well no problem
-* Duration : TBD 
-* DateTime : TBD
-* ID: U16 (2 byte) or U64 (8 byte)
-* Int : 16 byte is i128 very large
-* Real : f64 (8 byte) or even f128 (16byte) 
-* Hash : cover MD5 (is ok) 
-* UUID: 16 byte is the common size
-* BOOL: no problem
-* ENUM : TBD
-* Vector / Array: TBD
+* TEXT   : in UTF8 this (16 byte) is sufficient for English (24 bytes for unknown language)
+* DATE   : Timestamp / Date / Duration / DateTime : here as well no problem
+* REF    : U16 (2 byte) or U64 (8 byte)
+* INT    : 16 byte is i128 very large
+* REAL   : f64 (8 byte) or even f128 (16byte) 
+* HASH   : cover MD5 (is ok) 
+* UUID   : 16 byte is the common size
+* BOOL   : no problem
+* ENUM   : TBD
+* VECTOR : TBD (array)
 * LinkSet: TBD
 * Compressed Text Reference: TBD 
 * Version / Revision: TBD ...
