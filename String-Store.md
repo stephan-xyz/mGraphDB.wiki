@@ -1,7 +1,7 @@
 The mGraphDB string store is a lightweight, append-only subsystem optimized for fast deduplicated UTF-8 strings such as URLs, property names, or short text values.
 It provides compact 64-bit references for internal use and 128-bit content hashes for global stability and integrity.
 
-Targets
+## Targets
 * Minimal footprint, embeddable like SQLite
 * Append-only: never rewrite or delete data
 * Built-in deduplication
