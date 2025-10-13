@@ -9,12 +9,14 @@ It provides compact 64-bit references for internal use and 128-bit content hashe
 * Stable across compaction
 * Simple KISS layout and API
 
-
+```
    SegmentFile
    ├─ Block[0..N]            // compressed data blocks (~64 KiB each)
    ├─ BlockDirectory         // offsets/sizes for all blocks
    ├─ [optional] BloomBits   // bit array (~1 MiB per 1 M strings @ 1% FPR)
    └─ SegmentFooter          // offsets, counts, CRCs, magic
+
+```
 
 Each entry inside a block:
 [hash128][varint len][UTF-8 bytes][crc32]
