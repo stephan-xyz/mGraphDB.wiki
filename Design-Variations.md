@@ -56,18 +56,20 @@ The type is stored within the flags (see e.g. nodes)
 The following types which could be supported, it is not clear the final scope.
 
 Value (data 16byte) : Small Graph DB
-* TEXT   : in UTF8 this (16 byte) is sufficient for English (24 bytes for unknown language)
-* DATE   : Timestamp / Date / Duration / DateTime : here as well no problem
-* REF    : U16 (2 byte) or U64 (8 byte)
-* INT    : 16 byte is i128 very large
-* REAL   : f64 (8 byte) or even f128 (16byte) 
-* HASH   : cover MD5 (is ok) 
-* UUID   : 16 byte is the common size
-* BOOL   : no problem
-* ENUM   : TBD
-* VECTOR : TBD (array)
-* LinkSet: TBD
-* Compressed Text Reference: TBD 
-* Version / Revision: TBD ...
-* Geo coordinates : TBD
-* Complex numbers:  f64 pair, same size
+* STRING  : in UTF8 this (16 byte) is sufficient for English (24 bytes for unknown language) - xsd:string
+* BOOL    : xsd:boolean or even a list of bool flags  
+* DECIMAL : f64 (8 byte) or even f128 (16byte) - xsd:decimal / xsd:double / xsd:float
+* INTEGER : 16 byte is i128 very large - xsd:integer
+* COMPLEX : two f64 -> 16 bytes - ex:complex
+* DATE    : Timestamp / Date / Duration** / DateTime - xsd:date / xsd:time / xsd:dateTime / xsd:dateTimeStamp / xsd:duration
+* UUID    : 16 byte is the common size - e.g. urn:uuid 
+* HASH    : cover MD5 (is ok) ex:md5
+* URL     : primary a references to the string store as usually URL to long for the 16byte buffer.
+* TEXT    : similar as URL, reference to the string store for longer text (maybe not required and STRING cover both)
+* FILE    : store a file within the database, could be used e.g. form images or long text in a text / html / md file. 
+* REF     : internal reference (e.g. to string store) U16 (2 byte) or U64 (8 byte) - required?
+* VECTOR  : reference to the optional vector store to cover the multiple dimensions of a vector set. 
+* GEO     : LAT / LONG need 16 bytes e.g geo:wgs84_pos 
+* VERSION : somehow a version counter to store the history of changes / but maybe handed on a higher abstraction layer
+* ENUM    : TBD
+
