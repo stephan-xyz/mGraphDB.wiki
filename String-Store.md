@@ -10,6 +10,7 @@ It provides compact 64-bit references for internal use and 128-bit content hashe
 * Simple KISS layout and API
 
 
+```
 [SegmentFile 1]
 [SegmentHeader]
 [ Block 0   | (payload compressed) (EntryOffsets trailer, uncompressed) ] (~64 KiB each)
