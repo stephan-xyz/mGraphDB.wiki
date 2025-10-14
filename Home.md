@@ -1,5 +1,5 @@
 # Welcome to the mGraphDB manual!
-**This project cover obviously a Graph Database published fully as public domain.**
+**This project cover obviously a Graph Database published under MIT License.**
 
 On the following pages you find all the essential information about the project and its architecture.
 
