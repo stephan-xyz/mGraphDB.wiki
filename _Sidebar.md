@@ -2,4 +2,5 @@
 - [General-Concepts](General-Concepts)
 - [Architecture](Architecture)
 - [Design Variations](Design-Variations)
+- [String Store](String-Store)
 - [FAQ](FAQ)
