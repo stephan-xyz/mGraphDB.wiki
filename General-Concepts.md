@@ -16,3 +16,6 @@ In other words, all is a node.
 
 <img width="665" height="448" alt="Screenshot 2025-10-12 at 17 20 34" src="https://github.com/user-attachments/assets/9eff4527-5947-48cd-a420-5869333a728f" />
 
+## Database
+
+The database shall be modular but there is at the moment not the intention to provide different [Persistent Layer] implementations.
