@@ -10,7 +10,9 @@ The following image use the vocabulary [RDFS](https://www.w3.org/TR/rdf12-schema
 <img width="644" height="629" alt="Screenshot 2025-10-12 at 17 00 29" src="https://github.com/user-attachments/assets/a49d1955-32a3-4abd-afe2-0cb44c6c2807" />
 
 
-On special case in this database is, all elements like Edge and Property are all "subclasses" of a Node. In other words, all is a node.
+On special case in this database is, all elements like Edge and Property are all "subclasses" of a Node. 
+
+In other words, all is a node.
 
 <img width="665" height="448" alt="Screenshot 2025-10-12 at 17 20 34" src="https://github.com/user-attachments/assets/9eff4527-5947-48cd-a420-5869333a728f" />
 
