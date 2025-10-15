@@ -1,6 +1,6 @@
 - [Home](Home)
 - [General-Concepts](General-Concepts)
-- [Persisten Layer](Persisten-Layer)
+- [Persistent Layer](Persistent-Layer)
 - [String Store](String-Store)
 
 <!-- 
