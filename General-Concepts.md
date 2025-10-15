@@ -18,4 +18,15 @@ In other words, all is a node.
 
 ## Database
 
-The database shall be modular but there is at the moment not the intention to provide different [Persistent-Layer](Persistent-Layer) implementations.
+The database shall be modular but there is at the moment not the intention to provide different [Persistent-Layer](Persistent-Layer) implementations. The core of the database concept is a [Persistent-Layer](Persistent-Layer) which cover different requirements by configuration. The following list of requirements provide an idea:
+- Space optimization, reduce the disk space really to an minimum by
+  - in memory of index 
+  - shore reference types
+  - optional features (e.g. bool filter)
+- Speed optimization, increase speed (especially for big data sets) by
+  - on disk index files
+  - bidirectional references in the graph
+  - bigger hash types
+
+
+
