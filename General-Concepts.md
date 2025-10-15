@@ -5,7 +5,7 @@ The database is aligned to the [Graph Theory](https://en.wikipedia.org/wiki/Grap
 ## Graph Concept
 * Typical elements of a graph are Node, Edge and Property.
 
-The following image use the vocabulary [RDFS](https://www.w3.org/TR/rdf12-schema/) just as an example. This does not mean the database design will cover all [RDF Concepts](https://www.w3.org/TR/rdf12-concepts/). 
+The following image use the vocabulary [RDFS](https://www.w3.org/TR/rdf12-schema/) just as an example. This does not mean the database design will cover [RDF Concepts](https://www.w3.org/TR/rdf12-concepts/). 
 
 <img width="644" height="629" alt="Screenshot 2025-10-12 at 17 00 29" src="https://github.com/user-attachments/assets/a49d1955-32a3-4abd-afe2-0cb44c6c2807" />
 
