@@ -18,4 +18,4 @@ In other words, all is a node.
 
 ## Database
 
-The database shall be modular but there is at the moment not the intention to provide different [Persistent Layer](Persistent-Layer) implementations.
+The database shall be modular but there is at the moment not the intention to provide different [Persistent-Layer](Persistent-Layer) implementations.
