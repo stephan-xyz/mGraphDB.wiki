@@ -1,4 +1,4 @@
-The database and all its component cover the following general concepts structured according to general database requirements 
+The database and all its component cover the following general concepts, structured according to general database requirements 
 
 The database is aligned to the [Graph Theory](https://en.wikipedia.org/wiki/Graph_theory) and essentially inspired by [Neo4J](https://neo4j.com/).
 
