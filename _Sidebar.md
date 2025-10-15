@@ -1,6 +1,6 @@
 - [Home](Home)
 - [General-Concepts](General-Concepts)
 - [Architecture](Architecture)
-- [Design Variations](Design-Variations)
+- [Persisten Layer](Persisten-Layer)
 - [String Store](String-Store)
 - [FAQ](FAQ)
