@@ -22,7 +22,7 @@ The database shall be modular but there is at the moment not the intention to pr
 - Space optimization, reduce the disk space really to an minimum by
   - in memory of index 
   - shore reference types
-  - optional features (e.g. bool filter)
+  - optional features (e.g. Bloom filter)
 - Speed optimization, increase speed (especially for big data sets) by
   - on disk index files
   - bidirectional references in the graph
