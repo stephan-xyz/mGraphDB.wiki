@@ -30,3 +30,4 @@ The database shall be modular but there is at the moment not the intention to pr
 
 
 
+Further details about the modules are available on the [Architecture](Architecture)
